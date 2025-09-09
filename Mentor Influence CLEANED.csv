@@ -1,0 +1,98 @@
+"RespondentID","sex","year","age","ethn","spec_intrst","ment_spec","spec_infl_by_ment","cardio_intrst","considered_cardio","had_ment","ment_same_schl","rsrch_w_ment","ment_had_infl_spec","ment_infl_carrer","ment_supprt","ment_encrg_cardio","ment_hlp_w_barrier","spec_barrier","why_not_cardio","ment_find","infl_ways","ment_improve_suggest","ment_met_freq","ment_rate","ment_imprtnt"
+1,"Female",2,"18 - 20","Other","Pediatrics","Pediatrics","Pediatrics","Not interested at all","No","Yes","No","No","Yes","Yes","No",NA,"No","Length of training","Personal interest in another specialty","Other","Encouragement","More structured programs;Increased access to mentors","Every few months","Excellent","Moderately important"
+2,"Female",4,"21 - 23","Black / African American","Internal Medicine","Internal Medicine","Internal Medicine","Moderately interested","Yes","Yes","No","No","Yes","Yes","Yes",NA,"Yes","Work-life balance;Length of training;Financial considerations;Competitiveness of the field","Other","Other","Guidance;Clinical exposure;Encouragement","More structured programs;Increased access to mentors;More frequent meetings;Greater diversity of mentors","Weekly","Good","Extremely important"
+3,"Female",5,"21 - 23","Prefer not to say",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+4,"Female",3,"18 - 20","Hispanic / Latino",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+5,"Female",5,"24 - 26","Black / African American","Internal Medicine","Family Medicine","Internal Medicine","Moderately interested","Yes","Yes","No","No","No","Yes","Yes",NA,"No","Work-life balance;Length of training;Competitiveness of the field","Personal interest in another specialty","Self-initiative","Guidance;Networking;Research opportunities;Clinical exposure;Encouragement","More structured programs;Better mentor matching;Increased access to mentors;More frequent meetings;Greater diversity of mentors","Once or twice a year","Good","Extremely important"
+6,"Female",4,"24 - 26","Other","Other","Other","Other","Moderately interested","No","Yes","No","No","No","No","Yes",NA,"No","Work-life balance","Personal interest in another specialty;Job prospects","Other","Clinical exposure;Encouragement","Increased access to mentors","Once or twice a year","Excellent","Moderately important"
+7,"Female",5,"21 - 23","Black / African American","Internal Medicine","Internal Medicine","Internal Medicine","Slightly interested","No","Yes","Yes","No","Yes","Yes","Yes",NA,"Yes","Work-life balance","Personal interest in another specialty;Perceived work-life balance;Length of training","Self-initiative","Guidance;Encouragement","Better mentor matching;Increased access to mentors;Greater diversity of mentors","Monthly","Average","Extremely important"
+8,"Female",5,"21 - 23","Black / African American","Neurology","Neurology","Neurology","Very interested","Yes","Yes","Yes","No","Yes","Yes","Yes",NA,"No","Length of training","Personal interest in another specialty","Self-initiative","Networking","More structured programs;Better mentor matching;Increased access to mentors;Greater diversity of mentors","Every few months","Average","Extremely important"
+9,"Male",5,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+10,"Male",4,"21 - 23","Other",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+11,"Female",4,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+12,"Female",3,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+13,"Male",5,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,"Female",6,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+15,"Female",3,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+16,"Female",6,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+17,"Female",4,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+18,"Female",4,"24 - 26","Black / African American","Other","Family Medicine","Other","Not interested at all","No","Yes","Yes","No","Yes","Yes","Yes",NA,"Yes","Length of training;Financial considerations;Competitiveness of the field","Personal interest in another specialty;Perceived work-life balance;Influence from other mentors;Job prospects","Through a program","Guidance;Networking;Clinical exposure;Encouragement","More structured programs;Better mentor matching;Increased access to mentors;More frequent meetings;Greater diversity of mentors","Weekly","Good","Extremely important"
+19,"Male",3,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+20,"Female",4,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+21,"Female",4,"21 - 23","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+22,"Female",4,"21 - 23","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+23,"Male",4,"21 - 23","White / Caucasian","Surgery","Pediatrics","Surgery","Not interested at all","No","Yes","Yes","No","Yes","Yes","Yes",NA,"Yes","Lack of mentorship","Job prospects","Faculty assignment","Networking;Research opportunities","Increased access to mentors","Monthly","Good","Very important"
+24,"Male",4,"24 - 26","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+25,"Female",4,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+26,"Female",4,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+27,"Male",5,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+28,"Male",3,"18 - 20","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+29,"Male",4,"24 - 26","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+30,"Female",4,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+31,"Female",5,"24 - 26","Asian / Pacific Islander","Internal Medicine","Internal Medicine","Cardiology","Moderately interested","Yes","Yes","No","Yes","Yes","No","Yes","Yes","Yes","Work-life balance;Lack of mentorship","Personal interest in another specialty;Perceived work-life balance","Through a program","Guidance;Networking;Research opportunities","More structured programs;Better mentor matching;Increased access to mentors;More frequent meetings;Greater diversity of mentors","Every few months","Average","Very important"
+32,"Male",3,"21 - 23","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+33,"Male",3,"21 - 23","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+34,"Male",2,"18 - 20","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+35,"Male",3,"18 - 20","Middle Eastern/North African","Family Medicine","Other",NA,"Moderately interested","Yes","Yes","Yes","No","No","No","No",NA,"No","Work-life balance;Length of training;Financial considerations","Length of training","Other","Guidance","Increased access to mentors;Greater diversity of mentors","Weekly","Good","Very important"
+36,"Female",4,"18 - 20","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+37,"Female",4,"21 - 23","Other",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+38,"Male",6,"27 - 29","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+39,"Female",2,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+40,"Female",6,"24 - 26","Other","Other","Pediatrics",NA,"Moderately interested","No","Yes","Yes","No","No","No","No",NA,"No","Work-life balance;Length of training;Financial considerations;Lack of mentorship","Personal interest in another specialty;Perceived work-life balance;Length of training","Faculty assignment","Encouragement;Other","More structured programs;Better mentor matching;More frequent meetings","Every few months","Excellent","Extremely important"
+41,"Female",6,"24 - 26","Black / African American","Psychiatry","Pediatrics",NA,"Moderately interested","No","Yes","Yes","No","No","No","Yes",NA,"No","Other","Other","Faculty assignment","Encouragement;Other","More structured programs;Better mentor matching;Greater diversity of mentors","Every few months","Good","Moderately important"
+42,"Female",6,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+43,"Male",4,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+44,"Male",6,"24 - 26","Black / African American","Other","Other","Other","Slightly interested","Yes","Yes","No","Yes","No","Yes","Yes",NA,"Yes","Work-life balance","Perceived work-life balance","Self-initiative","Research opportunities","More frequent meetings;Greater diversity of mentors","Weekly","Excellent","Very important"
+45,"Female",3,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+46,"Female",3,"21 - 23","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+47,"Female",5,"24 - 26","Other","Cardiology","Cardiology","Cardiology","Moderately interested","Yes","Yes","Yes","No","Yes","Yes","Yes","Yes","Yes","Work-life balance","Personal interest in another specialty","Faculty assignment","Guidance;Clinical exposure;Encouragement","Better mentor matching;Increased access to mentors;More frequent meetings","Every few months","Excellent","Very important"
+48,"Female",4,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+49,"Male",5,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+50,"Male",5,"24 - 26","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+51,"Male",5,"21 - 23","Asian / Pacific Islander","Other","Other","Other","Not interested at all","No","Yes","No","No","Yes","Yes","Yes","Yes","Yes","Work-life balance;Financial considerations","Personal interest in another specialty;Perceived work-life balance;Job prospects","Other","Guidance;Clinical exposure;Other","More structured programs;Better mentor matching;More frequent meetings;Greater diversity of mentors;Other","Monthly","Average","Moderately important"
+52,"Female",3,"24 - 26","Middle Eastern/North African","Surgery","Internal Medicine","Other","Very interested","Yes","Yes","Yes","No","Yes","No","Yes",NA,"No","Other","Personal interest in another specialty","Faculty assignment","Other","Increased access to mentors","Once or twice a year","Average","Very important"
+53,"Female",4,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+54,"Male",3,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+55,"Female",4,"18 - 20","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+56,"Male",6,"24 - 26","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+57,"Female",5,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+58,"Male",5,"24 - 26","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+59,"Male",3,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+60,"Male",3,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+61,"Male",3,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+62,"Female",4,"24 - 26","Middle Eastern/North African","Neurology","Other","Neurology","Slightly interested","No","Yes","No","No","Yes","Yes","Yes",NA,"Yes","Financial considerations;Competitiveness of the field","Perceived work-life balance;Length of training","Through a program","Networking;Clinical exposure;Encouragement","More structured programs;Better mentor matching;Increased access to mentors;More frequent meetings","Every few months","Average","Extremely important"
+63,"Male",5,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+64,"Female",3,"24 - 26","Black / African American","Surgery","Surgery","Surgery","Slightly interested","Yes","Yes","No","No","Yes","Yes","Yes",NA,"No","Work-life balance;Length of training;Financial considerations;Competitiveness of the field","Influence from other mentors;Job prospects;Other","Self-initiative","Guidance;Networking;Clinical exposure;Encouragement","Better mentor matching;Increased access to mentors;More frequent meetings","Every few months","Good","Very important"
+65,"Male",3,"24 - 26","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+66,"Male",3,"21 - 23","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+67,"Male",4,"24 - 26","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+68,"Female",4,"21 - 23","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+69,"Male",4,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+70,"Male",4,"24 - 26","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+71,"Male",5,"27 - 29","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+72,"Female",5,"24 - 26","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+73,"Male",6,"27 - 29","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+74,"Female",5,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+75,"Male",4,"21 - 23","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+76,"Male",5,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+77,"Female",4,"21 - 23","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+78,"Male",5,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+79,"Male",2,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+80,"Male",6,"27 - 29","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+81,"Male",5,"24 - 26","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+82,"Female",1,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+83,"Male",1,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+84,"Male",2,"21 - 23","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+85,"Female",1,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+86,"Male",5,"21 - 23","Asian / Pacific Islander","Cardiology","Cardiology","Cardiology","Very interested","Yes","Yes","Yes","No","Yes","Yes","Yes","Yes","No","Length of training;Competitiveness of the field","Other","Self-initiative","Guidance;Networking;Clinical exposure;Encouragement","More structured programs;Better mentor matching;Increased access to mentors;More frequent meetings;Greater diversity of mentors","Monthly","Excellent","Extremely important"
+87,"Male",6,"24 - 26","White / Caucasian","Internal Medicine","Family Medicine","Internal Medicine","Slightly interested","Yes","Yes","No","Yes","Yes","Yes","Yes",NA,"Yes","Lack of mentorship","Perceived work-life balance;Length of training;Job prospects","Other","Guidance;Networking;Research opportunities;Clinical exposure;Encouragement","More structured programs;Better mentor matching;Increased access to mentors","Every few months","Excellent","Extremely important"
+88,"Female",1,"18 - 20","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+89,"Female",1,"21 - 23","Black / African American",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+90,"Male",3,"24 - 26","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+91,"Male",3,"24 - 26","Middle Eastern/North African",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+92,"Female",4,"24 - 26","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+93,"Female",3,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+94,"Female",4,"24 - 26","White / Caucasian",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+95,"Female",3,"24 - 26","Asian / Pacific Islander",NA,NA,NA,NA,NA,"No",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+96,"Male",5,"27 - 29","Middle Eastern/North African","Other","Other","Other","Slightly interested","Yes","Yes","No","No","Yes","Yes","Yes",NA,"No","Financial considerations;Lack of mentorship","Personal interest in another specialty;Perceived work-life balance;Length of training","Other","Clinical exposure;Encouragement","More structured programs;Increased access to mentors","Every few months","Average","Extremely important"
+97,"Female",6,"21 - 23","Hispanic / Latino","Cardiology","Cardiology","Cardiology","Extremely interested","Yes","Yes","Yes","Yes","Yes","Yes","Yes","Yes","Yes","Competitiveness of the field","Other","Self-initiative","Networking;Encouragement","More structured programs;Better mentor matching","Every few months","Good","Extremely important"
